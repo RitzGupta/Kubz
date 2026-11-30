@@ -12,7 +12,7 @@ apps:
 
     build:
       context: ./app-1
-      dockerfile: Dockerfile
+      #dockerfile: Dockerfile
 
     runtime:
       port: 5000
