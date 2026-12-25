@@ -2,7 +2,7 @@
 #
 # This repo holds two apps. Each declares where its code lives and how it runs.
 # Cluster and namespace are chosen at deploy time, not here.
-
+ 
 version: v1
 
 apps:
